@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães (BrunoxDev)** — criado em 25/12/2026.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães (BrunoxDev)**.
 > Skill: **C++** · Nível: **avançado**
 
 ## O que é
@@ -18,6 +18,10 @@ Fila de eventos ordenada por tempo (priority_queue); cada atendimento agenda o p
 
 Compile: `g++ -std=c++17 -O2 main.cpp -o banco && ./banco`.
 
-## O que demonstra
+## Habilidades desenvolvidas
 
-Simulação, filas de prioridade, aleatoriedade e estatística em C++.
+Neste projeto, desenvolvi e pratiquei:
+
+- Simulação de eventos discretos em C++
+- Filas e alocação de recursos (caixas)
+- Estatísticas de tempo de espera
